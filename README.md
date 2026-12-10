@@ -3,8 +3,9 @@
     <img src="https://raw.githubusercontent.com/alazad214/alazad214/refs/heads/main/cover.png" alt="Cover Banner" width="100%">
 </p>
 
-## Hello! I'm Azad, a Software Developer based in Bangladesh.
-I'm currently working on cross-platform mobile application development using Flutter, building high-quality apps for Android, iOS, and Flutter Web. I enjoy exploring new technologies to build innovative and impactful applications.
+## Hello! I'm Azad,
+Exploring the intersection of AI, technology, and human ingenuity.
+Focused on building privacy-first products, understanding digital security, and shaping a future where technology empowers without compromising privacy. 🚀
 
 ## Tech Stack:
 
