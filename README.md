@@ -3,8 +3,7 @@
     <img src="https://raw.githubusercontent.com/alazad214/alazad214/refs/heads/main/cover.png" alt="Cover Banner" width="100%">
 </p>
 
-## Hello! I'm Azad,
-Exploring the intersection of AI, technology, and human ingenuity.
+Hello! I'm Azad, exploring the intersection of AI, technology, and human ingenuity.
 Focused on building privacy-first products, understanding digital security, and shaping a future where technology empowers without compromising privacy. 🚀
 
 ## Tech Stack:
